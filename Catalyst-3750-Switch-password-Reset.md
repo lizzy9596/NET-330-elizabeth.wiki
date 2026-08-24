@@ -1,5 +1,6 @@
-This documentation is for the Catalyst 3750
- using this documentation:[catalyst-2950-series-switches](https://www.cisco.com/c/en/us/support/docs/switches/catalyst-2950-series-switches/12040-pswdrec-2900xl.html)
+ Catalyst 3750 reset
+ Using this documentation:
+[catalyst-2950-series-switches](https://www.cisco.com/c/en/us/support/docs/switches/catalyst-2950-series-switches/12040-pswdrec-2900xl.html)
 
 Steps:
 
