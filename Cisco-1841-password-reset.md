@@ -1,5 +1,5 @@
 Cisco 1841 router password reset
-[source](https://artofrf.com/2019/09/12/password-recovery-cisco-1841-router/)
+[source](https://community.spiceworks.com/t/cisco-1841-password-recovery/324554)
 
 1. plug serial cord into the console port on router
 2. Type `ena`
