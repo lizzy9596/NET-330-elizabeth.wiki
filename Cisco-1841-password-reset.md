@@ -9,3 +9,5 @@ Cisco 1841 router password reset
 5. Type `end`
 6. Type `write memory`
 
+Troubleshooting:
+Make sure to find the correcxt documentation on the router, the first guide I found didn't have good documentation
