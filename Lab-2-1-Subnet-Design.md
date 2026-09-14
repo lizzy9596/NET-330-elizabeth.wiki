@@ -25,5 +25,17 @@ Configure VLAn
 To add the Vlans I used the configuration tool, but to do it manually use these commands:
 <img width="351" height="172" alt="image" src="https://github.com/user-attachments/assets/50f7e0e2-4ae5-400a-a242-691a221df66f" />
 
+For the switches:
+* All edge switches assigned VLAN 100 (FacStaff) on ports 4-12 
+<img width="513" height="48" alt="image" src="https://github.com/user-attachments/assets/e8763bfe-646d-4e0c-b844-886949005588" />
 
+* All edge switches assigned VLAN 110 (Student) on ports 13-20
+<img width="491" height="53" alt="image" src="https://github.com/user-attachments/assets/66d569eb-2874-403b-81ad-eb76500339a7" />
+
+
+* East-Edge-02 assigned VLAN 130 (Lab1) on ports 21-24
+<img width="531" height="68" alt="image" src="https://github.com/user-attachments/assets/0ca5c77e-ef87-4487-bc3b-db83dec33f69" />
+
+
+* West-Edge-02 assigned VLAN 140 (Lab2) on ports 21-24
 
