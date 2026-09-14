@@ -42,3 +42,8 @@ For the switches:
 
 (I accidently did it on the edge switch, but this is for the core switch.)
 
+
+## Enable routing on the the East-Core Switch
+<img width="697" height="157" alt="image" src="https://github.com/user-attachments/assets/8c39afe1-551a-4ea5-9928-6f3d0e3614b3" />
+
+
