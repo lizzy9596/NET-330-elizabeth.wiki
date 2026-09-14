@@ -6,6 +6,8 @@
 
 * [VLAN configuration](https://github.com/lizzy9596/NET-330-elizabeth/wiki/Lab-2-1-Subnet-Design/_edit#configure-vlan)
 
+* [Configure Trunking](https://github.com/lizzy9596/NET-330-elizabeth/wiki/Lab-2-1-Subnet-Design/_edit#configure-trunking)
+
 ## Subnet Mask
 
 Before I started the subnet mask table I sorted the Vlans by the amount of hosts needed. I then found the closest power of 2 and added one to find the subnet. (For example, 1024 is 2 to the 11). i then subtracted the exponent from 32. For example, 1024 is 2 to the 11, you then subtract 32-11, to get /21 or 255.255.248.
@@ -33,4 +35,7 @@ For the switches:
 
 * West-Edge-02 assigned VLAN 140 (Lab2) on ports 21-24
 <img width="488" height="48" alt="image" src="https://github.com/user-attachments/assets/3c6c275c-c832-45a2-a30d-94adb4feb04a" />
+
+## Configure Trunking
+
 
