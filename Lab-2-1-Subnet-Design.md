@@ -40,4 +40,5 @@ For the switches:
 
 <img width="666" height="81" alt="image" src="https://github.com/user-attachments/assets/757d6ff8-e96f-4c8f-8942-0a8424d77cdc" />
 
+(I accidently did it on the edge switch, but this is for the core switch.)
 
