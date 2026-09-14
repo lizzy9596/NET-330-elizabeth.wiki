@@ -20,3 +20,10 @@ To get the IP addresses I subtracted the subnet netmask number from 256. Using t
 
 <img width="609" height="221" alt="image" src="https://github.com/user-attachments/assets/ece5d474-6d9f-475c-8b03-f9aa9c4f1bb3" />
 
+Configure VLAn
+
+To add the Vlans I used the configuration tool, but to do it manually use these commands:
+<img width="351" height="172" alt="image" src="https://github.com/user-attachments/assets/50f7e0e2-4ae5-400a-a242-691a221df66f" />
+
+
+
