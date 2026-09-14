@@ -35,7 +35,7 @@ commands for static NAT with example
 
 <img width="435" height="34" alt="image" src="https://github.com/user-attachments/assets/2640f80b-b207-4aad-8740-2f9b753722e2" />
 
-Configure Static NAT on Router 1
+## Configure Static NAT on Router 1
 
 1. Define "Inside" and "Outside" on your NAT interfaces:
 
