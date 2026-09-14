@@ -32,4 +32,5 @@ For the switches:
 
 
 * West-Edge-02 assigned VLAN 140 (Lab2) on ports 21-24
+![Uploading image.png…]()
 
