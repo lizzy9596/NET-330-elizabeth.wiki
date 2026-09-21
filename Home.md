@@ -6,6 +6,7 @@
 * [[Lab 3-3 DHCP Server ]]
 * [[ Lab 4-1: Small Enterprise ]]
 * [[ Lab 6-1 Static NAT ]]
+* [[Lab 6-2 NAT Configuration - PAT]]
  
 
 ### Notes
