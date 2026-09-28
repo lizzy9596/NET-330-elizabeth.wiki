@@ -1,3 +1,6 @@
+
+# Lab 5 1: Small Enterprise Class Lab
+
 ## To start I made a subnet table:
 <img width="609" height="423" alt="image" src="https://github.com/user-attachments/assets/b93680ed-890b-4bf6-8525-d799ff040c3a" />
 
@@ -17,5 +20,5 @@ I used DHCP server pool to make the table:
 <img width="584" height="252" alt="image" src="https://github.com/user-attachments/assets/c01a716a-5372-44df-b7d6-ca4723a29461" />
 
 I then used the dhcp helper on all the switches:
-`ip helper-address 10.20.6.2`
+`ip helper-address 10.20.6.3`
 
