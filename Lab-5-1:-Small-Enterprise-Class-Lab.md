@@ -22,3 +22,9 @@ I used DHCP server pool to make the table:
 I then used the dhcp helper on all the switches:
 `ip helper-address 10.20.6.3`
 
+## DNS:
+To Start I enabled DNS under the services tab.
+
+<img width="870" height="460" alt="image" src="https://github.com/user-attachments/assets/7daf7d6b-39fd-4d9b-995b-8db677dbb16a" />
+I was having difficulty enabling
+
